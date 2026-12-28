@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.16.0](https://github.com/KaguyaJs/Yunzai-DF-Plugin/compare/yunzai-df-plugin-v2.15.0...yunzai-df-plugin-v2.16.0) (2026-12-28)
+
+
+### ✨ 新功能
+
+* **CodeUpdate:** 重做晴空蓝图主题并保留原有七套主题 ([a424530](https://github.com/KaguyaJs/Yunzai-DF-Plugin/commit/a424530fe789bfb533428b8da9533acdba7b0bc2))
+
 ## [2.15.0](https://github.com/KaguyaJs/Yunzai-DF-Plugin/compare/yunzai-df-plugin-v2.14.0...yunzai-df-plugin-v2.15.0) (2026-12-28)
 
 
